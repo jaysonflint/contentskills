@@ -587,6 +587,34 @@
    "group": "Frame",
    "piece": "overlays/track-world",
    "description": "One persistent closed production track drawn as a pure function of absolute story time (props.base + t, props.wt = word start times): stations for ask, average answers, one task, check, fix, next, small steps, redo, finish and the loop, with a camera that whips, punches in, rolls and pulls back to show the whole loop."
+  },
+  {
+   "id": "reset-ground",
+   "name": "Reset ground (background of the starting-over shot video)",
+   "group": "Frame",
+   "piece": "overlays/reset-ground",
+   "description": "The one merlot ground of a beats video (draft-ground: cover-line headline with one gold italic word, rolling from the previous shot, comet to the drawing) with one drawing set mounted on it (props.figure.set: reset = fig-reset, grind = fig-grind, praise = fig-praise)."
+  },
+  {
+   "id": "fig-reset",
+   "name": "Figure reset (one editorial drawing per phrase of a starting-over script)",
+   "group": "Frame",
+   "piece": "overlays/fig-reset",
+   "description": "Drawn per phrase (props.beat: ring, rings, week, home, mugs, mirror, mirror-back, metronome, calendar, calendar-blank, candles, hourglass, signpost, checklist, fingerprint, notepad, gift, slate-wipe, table, slate-write, chalk-down, door), timed by props.ev; the mirror, calendar and slate carry across cuts; the door ends on a handle and a Follow chip (props.handle)."
+  },
+  {
+   "id": "fig-grind",
+   "name": "Figure grind (one editorial drawing per phrase of a show-up-every-day talk)",
+   "group": "Frame",
+   "piece": "overlays/fig-grind",
+   "description": "Drawn per phrase (props.beat: chain, date, live, year, perday, fanfare, gone, stuck, plant, stopwatch, hoop, feed, stats, stop, lane, twodays, bricks, steps), timed by props.ev; props.date for the calendar page; props.label: false hides the FIG. label."
+  },
+  {
+   "id": "fig-praise",
+   "name": "Figure praise (one editorial drawing per phrase of a customer testimonial)",
+   "group": "Frame",
+   "piece": "overlays/fig-praise",
+   "description": "Drawn per phrase of a 'raise the price' testimonial (props.beat: tag, steal, stack, simple, scale, card, strike, cloud, bulb, puzzle), timed by props.ev; props.price and props.cost are the figures spoken; scale is a value column rising far above a dashed price line; props.label: false hides the FIG. label."
   }
  ]
 }
